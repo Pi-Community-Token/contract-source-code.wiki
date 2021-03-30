@@ -27,7 +27,7 @@ Due to the nature of the projects that the Pi Community fund finances (with a pa
 
 The token is a standard bep-20 issued on the binance smart chain. 
 
-Smart Contract Address - 0x8683ab306bb70276b6218e5738c647a33661074e
+Smart Contract Address - **0x8683ab306bb70276b6218e5738c647a33661074e**
 
 Token Name - Pi Community Fund Token
 
