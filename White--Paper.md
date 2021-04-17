@@ -60,7 +60,7 @@ There are various ways to obtain Pi Community Fund Tokens with 20% of the tokens
 
 Token distribution is fair and assigned in line with contribution to the project. Only 3% of tokens have been pre assigned to the founders and 10% set aside as project funding tokens. Everybody has equal opportunity to obtain the remaining 87% of tokens by contributing to our community or purchasing through our presale.
 
-Tokens can be purchased through our presale which begins on April 25th 2021 and will later be listed on Pancakeswap. Tokens can also be obtained for free through the initial distribution methods described below.
+Tokens can be purchased through our presale which begins on May 1st 2021 and will later be listed on Pancakeswap. Tokens can also be obtained for free through the initial distribution methods described below.
 
 ## Initial Distribution
 
