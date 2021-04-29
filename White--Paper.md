@@ -54,6 +54,10 @@ Founders rewards                                              3%
 
 As we involved in a presale we can not distribute any tokens until the presale finalises. Given that 20% of our tokens are available for free to our community, and that part of these free tokens are given to people who contribute to building our community, we needed to come up with an inventive way to be able to distribute tokens prior to the presale finalising. It is impossible to distribute our main token at this stage so we are using a secondary token equal in number to those that are available for free. Once the presale finishes then these tokens can be swapped 1:1 with our main token and will serve on further purpose after this point. This temporary free distribution token has 100 000 units which is equal to the number of our main token being given away for free. To add the temporary distribution token to your wallet use the following smart contract address 0x8683ab306bb70276b6218e5738c647a33661074e. Instructions for the token swap will be available on our website after our pre sale finalises.
 
+## Token Contract Ownership
+
+As soon as the presale finalises on Dxsale we utilise the renounce ownership function in our smart contract. This provides additional security to our community and token holders ensuring we have no control over the contract and that we can not instigate any of its functions. 
+
 ## How to Get Pi Community Tokens
 
 There are various ways to obtain Pi Community Fund Tokens with 20% of the tokens are assigned to people for free who contribute to the project and who join our community.
